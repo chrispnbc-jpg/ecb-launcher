@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-11-29",
+  "version": "1.0.4",
+  "tag": "Patch 1.0.4",
+  "title": "Patch notes, settings and the season pass",
+  "added": [
+   "Patch Notes and Report a bug buttons on the main screen",
+   "Settings: sound volume and text size (Normal, Large, Larger)",
+   "Season pass: rewards are earned by playing, no purchase ever needed",
+   "New Premium: unlimited hints",
+   "Hints by stars, a short video, or 5 a day with Remove Ads"
+  ],
+  "fixed": [
+   "Home screen buttons tidied up"
+  ],
+  "body": "What’s new\n• Patch Notes and Report a bug buttons on the main screen\n• Settings: sound volume and text size (Normal, Large, Larger)\n• Season pass: rewards are earned by playing, no purchase ever needed\n• New Premium: unlimited hints\n• Hints by stars, a short video, or 5 a day with Remove Ads\n\nWhat got fixed\n• Home screen buttons tidied up"
+ },
+ {
+  "date": "2026-11-26",
+  "version": "1.0.2",
+  "tag": "Patch 1.0.2",
+  "title": "Main menu and a guided tutorial",
+  "added": [
+   "New main menu",
+   "Guided practice game to learn how to play",
+   "Now installs on tablets"
+  ],
+  "fixed": [
+   "Fixed getting stuck after a video ad",
+   "Small fixes"
+  ],
+  "body": "What’s new\n• New main menu\n• Guided practice game to learn how to play\n• Now installs on tablets\n\nWhat got fixed\n• Fixed getting stuck after a video ad\n• Small fixes"
+ }
+]

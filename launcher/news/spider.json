@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-11-29",
+  "version": "1.0.4",
+  "tag": "Patch 1.0.4",
+  "title": "Patch notes, settings and the season pass",
+  "added": [
+   "Patch Notes and Report a bug buttons on the main screen",
+   "Settings: sound volume and text size (Normal, Large, Larger)",
+   "Season pass: rewards are earned by playing, no purchase ever needed",
+   "View Background: hide the cards and look at the scene",
+   "New Premium: unlimited undo and never an ad",
+   "Undo by watching a short video, or 5 a day with Remove Ads"
+  ],
+  "fixed": [
+   "Small fixes and smoother menus"
+  ],
+  "body": "What’s new\n• Patch Notes and Report a bug buttons on the main screen\n• Settings: sound volume and text size (Normal, Large, Larger)\n• Season pass: rewards are earned by playing, no purchase ever needed\n• View Background: hide the cards and look at the scene\n• New Premium: unlimited undo and never an ad\n• Undo by watching a short video, or 5 a day with Remove Ads\n\nWhat got fixed\n• Small fixes and smoother menus"
+ },
+ {
+  "date": "2026-11-26",
+  "version": "1.0.2",
+  "tag": "Patch 1.0.2",
+  "title": "Main menu and a guided tutorial",
+  "added": [
+   "New main menu",
+   "Guided practice game to learn how to play"
+  ],
+  "fixed": [
+   "Fixed getting stuck after a video ad",
+   "Small fixes"
+  ],
+  "body": "What’s new\n• New main menu\n• Guided practice game to learn how to play\n\nWhat got fixed\n• Fixed getting stuck after a video ad\n• Small fixes"
+ }
+]

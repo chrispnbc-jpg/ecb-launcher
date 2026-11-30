@@ -1,0 +1,18 @@
+[
+ {
+  "date": "2026-11-29",
+  "version": "1.0.0",
+  "tag": "Version 1.0.0",
+  "title": "Hearts is in testing",
+  "added": [
+   "First test release on Google Play",
+   "Patch Notes and Report a bug buttons on the main screen",
+   "Settings: sound volume and text size",
+   "Tutorial game from the main menu"
+  ],
+  "fixed": [
+   "Fixes from our own test rounds before release, including a crash and the phone Back button acting twice"
+  ],
+  "body": "What’s new\n• First test release on Google Play\n• Patch Notes and Report a bug buttons on the main screen\n• Settings: sound volume and text size\n• Tutorial game from the main menu\n\nWhat got fixed\n• Fixes from our own test rounds before release, including a crash and the phone Back button acting twice"
+ }
+]
