@@ -1,0 +1,71 @@
+<section aria-label="Monster Truck Total Carnage, out now on Roblox" aria-roledescription="carousel" class="mtp gutter" id="monster-truck">
+<style>
+.mtp{position:relative;isolation:isolate;overflow:hidden;padding-top:clamp(40px,6vw,84px);padding-bottom:clamp(40px,6vw,84px);border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 85% 10%,rgba(255,92,40,.16),rgba(255,92,40,0) 55%),radial-gradient(90% 80% at 0% 100%,rgba(41,231,255,.10),rgba(41,231,255,0) 60%),linear-gradient(180deg,var(--ink),var(--ink-2))}
+.mtp .mtp-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(24px,4vw,56px);align-items:center}
+.mtp .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#ffb347}
+.mtp .eyebrow i{width:8px;height:8px;border-radius:50%;background:#5cf0a4;box-shadow:0 0 10px #5cf0a4;animation:mtpPulse 1.6s ease-in-out infinite}
+@keyframes mtpPulse{50%{opacity:.35}}
+.mtp h2{margin:12px 0 0;line-height:1.02;font-size:clamp(2rem,4.6vw,3.6rem)}
+.mtp h2 em{display:block;font-style:normal;font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.08em;color:#ffd9c2;text-shadow:0 0 6px #ff5c28,0 0 22px rgba(255,92,40,.7),0 0 46px rgba(255,92,40,.35)}
+.mtp .mtp-texts{position:relative;margin-top:22px;min-height:7.4em}
+.mtp .mtp-t{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease;pointer-events:none}
+.mtp .mtp-t.on{opacity:1;transform:none;pointer-events:auto;position:relative}
+.mtp .mtp-t h3{font-family:var(--display);font-size:clamp(1.15rem,2vw,1.5rem);text-transform:uppercase;letter-spacing:.02em;color:var(--fg);margin:0}
+.mtp .mtp-t p{margin:10px 0 0;color:var(--fg-2);font-size:clamp(.98rem,1.3vw,1.1rem);line-height:1.6;max-width:34em}
+.mtp .mtp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.mtp .mtp-chips li{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:3px;border:1px solid var(--line);background:rgba(6,5,15,.55);color:var(--fg-2)}
+.mtp .mtp-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.mtp .btn.mtp-go{border-color:rgba(255,120,60,.85);background:linear-gradient(135deg,rgba(255,92,40,.55),rgba(255,92,40,.18) 60%,rgba(255,179,71,.3));text-shadow:0 0 8px rgba(255,120,60,.9);box-shadow:0 0 20px rgba(255,92,40,.38),inset 0 0 18px rgba(255,92,40,.2);color:#fff4ec}
+.mtp .mtp-stage{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,140,80,.35);box-shadow:0 0 0 1px rgba(0,0,0,.6),0 24px 60px rgba(0,0,0,.55),0 0 46px rgba(255,92,40,.18)}
+.mtp .mtp-stage figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease}
+.mtp .mtp-stage figure.on{opacity:1}
+.mtp .mtp-stage img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform 7s linear}
+.mtp .mtp-stage figure.on img{transform:scale(1.1)}
+.mtp .mtp-stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(6,5,15,.55),rgba(6,5,15,0) 35%)}
+.mtp .mtp-nav{position:absolute;left:14px;right:14px;bottom:12px;z-index:2;display:flex;align-items:center;gap:10px}
+.mtp .mtp-dots{display:flex;gap:8px;flex:1}
+.mtp .mtp-dots button{flex:1;max-width:64px;height:4px;padding:0;border:0;border-radius:2px;background:rgba(234,241,255,.28);cursor:pointer;position:relative;overflow:hidden}
+.mtp .mtp-dots button span{position:absolute;inset:0;width:0;background:#ff8a4c;box-shadow:0 0 8px #ff5c28}
+.mtp .mtp-dots button.on span{animation:mtpBar var(--mtp-ms,6500ms) linear forwards}
+.mtp.paused .mtp-dots button.on span{animation-play-state:paused}
+.mtp .mtp-dots button.done span{width:100%}
+@keyframes mtpBar{to{width:100%}}
+.mtp .mtp-arrow{width:38px;height:38px;border-radius:50%;border:1px solid rgba(234,241,255,.35);background:rgba(6,5,15,.6);color:var(--fg);display:grid;place-items:center;cursor:pointer}
+.mtp .mtp-arrow:hover,.mtp .mtp-arrow:focus-visible{border-color:#ff8a4c;color:#ffd9c2}
+.mtp .mtp-arrow svg{width:18px;height:18px}
+.mtp .mtp-count{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:var(--fg-2)}
+@media (max-width:520px){.mtp .mtp-count{display:none}}
+@media (max-width:880px){.mtp .mtp-grid{grid-template-columns:1fr}.mtp .mtp-stage{order:-1}.mtp .mtp-texts{min-height:0}}
+@media (prefers-reduced-motion:reduce){.mtp .mtp-stage img,.mtp .mtp-stage figure.on img{transform:none;transition:none}.mtp .mtp-t{transition:none}.mtp .eyebrow i{animation:none}}
+</style>
+<div class="inner mtp-grid">
+<div class="mtp-copy">
+<div class="eyebrow"><i aria-hidden="true"></i>Out now · Free on Roblox</div>
+<h2>Monster Truck <em>Total Carnage</em></h2>
+<div class="mtp-texts" aria-live="polite">
+<div class="mtp-t on" data-i="0"><h3>Big air. Bigger landings.</h3><p>Launch off the dam spillway, clear the canyon gaps and come down hard on whatever's left of the scrapyard. Every ramp in this desert is a dare.</p></div>
+<div class="mtp-t" data-i="1"><h3>Race anyone. Beat everyone.</h3><p>Sign up at the start line and tear across the salt flat, the dunes and the track loop. Bump, block and power-slide past the pack, then cash in your winnings.</p></div>
+<div class="mtp-t" data-i="2"><h3>Flatten the scrapyard.</h3><p>Row after row of abandoned cars, waiting for your tires. Crush them for XP, climb the season pass and chase the level 50 truck.</p></div>
+<div class="mtp-t" data-i="3"><h3>Your truck. Your rules.</h3><p>Pick your ride and your paint, crank the radio, then roll into Ricky's Monster Garage for the parts and upgrades that turn a junker into a legend.</p></div>
+</div>
+<ul class="mtp-chips" aria-label="In the game"><li>Races</li><li>Car crushing</li><li>Season pass</li><li>Ricky's Garage</li><li>Console · PC · Mobile</li></ul>
+<div class="mtp-cta">
+<a class="btn p mtp-go" href="https://www.roblox.com/games/95100157275698/Monster-Truck-Total-Carnage" rel="noopener" target="_blank">Play free on Roblox <svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn" href="#games">All our games</a>
+</div>
+</div>
+<div class="mtp-stage">
+<figure class="on" aria-roledescription="slide" aria-label="1 of 4"><img alt="A black monster truck with red rims flying over a pile of wrecked cars in a desert canyon" decoding="async" height="432" src="/assets/mt-slide-1.webp" width="768"/></figure>
+<figure aria-roledescription="slide" aria-label="2 of 4"><img alt="Two monster trucks racing side by side through desert dirt" decoding="async" height="432" loading="lazy" src="/assets/mt-slide-2.webp" width="768"/></figure>
+<figure aria-roledescription="slide" aria-label="3 of 4"><img alt="A monster truck crushing a row of rusty abandoned cars" decoding="async" height="432" loading="lazy" src="/assets/mt-slide-3.webp" width="768"/></figure>
+<figure aria-roledescription="slide" aria-label="4 of 4"><img alt="A pack of colourful monster trucks jumping dirt hills in a canyon arena" decoding="async" height="432" loading="lazy" src="/assets/mt-slide-4.webp" width="768"/></figure>
+<div class="mtp-nav">
+<button aria-label="Previous slide" class="mtp-arrow" data-d="-1" type="button"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<div class="mtp-dots"><button aria-label="Slide 1" class="on" type="button"><span></span></button><button aria-label="Slide 2" type="button"><span></span></button><button aria-label="Slide 3" type="button"><span></span></button><button aria-label="Slide 4" type="button"><span></span></button></div>
+<span class="mtp-count">01 / 04</span>
+<button aria-label="Next slide" class="mtp-arrow" data-d="1" type="button"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+</div>
+<script>(function(){var s=document.getElementById('monster-truck');if(!s)return;var MS=6500,figs=s.querySelectorAll('.mtp-stage figure'),txt=s.querySelectorAll('.mtp-t'),dots=s.querySelectorAll('.mtp-dots button'),cnt=s.querySelector('.mtp-count'),n=figs.length,i=0,t=null,hold=false,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;s.style.setProperty('--mtp-ms',MS+'ms');function go(k){i=(k+n)%n;for(var j=0;j<n;j++){figs[j].classList.toggle('on',j===i);txt[j].classList.toggle('on',j===i);dots[j].classList.remove('on');dots[j].classList.toggle('done',j<i)}void dots[i].offsetWidth;dots[i].classList.add('on');cnt.textContent=('0'+(i+1)).slice(-2)+' / '+('0'+n).slice(-2);arm()}function arm(){clearTimeout(t);if(!hold&&!reduce)t=setTimeout(function(){go(i+1)},MS)}function pause(p){hold=p;s.classList.toggle('paused',p);if(p)clearTimeout(t);else arm()}s.querySelectorAll('.mtp-arrow').forEach(function(b){b.addEventListener('click',function(){go(i+(+b.dataset.d))})});dots.forEach(function(b,k){b.addEventListener('click',function(){go(k)})});var st=s.querySelector('.mtp-stage');st.addEventListener('mouseenter',function(){pause(true)});st.addEventListener('mouseleave',function(){pause(false)});s.addEventListener('focusin',function(){pause(true)});s.addEventListener('focusout',function(){pause(false)});st.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(i-1);if(e.key==='ArrowRight')go(i+1)});var x0=null;st.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});st.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null});document.addEventListener('visibilitychange',function(){pause(document.hidden)});if(reduce){s.classList.add('paused')}go(0)})();</script>
+</section>
