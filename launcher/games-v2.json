@@ -1,1079 +1,1105 @@
 {
-  "schema": 2,
-  "updated": "2026-11-30",
-  "games": [
+ "schema": 2,
+ "updated": "2026-12-19",
+ "games": [
+  {
+   "id": "monster-truck",
+   "title": "Monster Truck Total Carnage",
+   "tagline": "Tear up a giant desert canyon: big-air jumps, races, car crushing, season pass rewards and Ricky's Monster Garage. Free on Roblox.",
+   "engine": "roblox",
+   "category": "action",
+   "platform": "roblox",
+   "free": true,
+   "roblox": {
+    "placeId": "95100157275698"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/monster-truck/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/monster-truck/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
     {
-      "id": "grand-farms",
-      "title": "Grand Farms",
-      "tagline": "Plant, raise and grow your own farm in a cozy valley.",
-      "engine": "unity",
-      "category": "farming",
-      "platform": "windows",
-      "version": "0.1.0",
-      "download": null,
-      "exe": "GrandFarms.exe",
-      "launchGate": true,
-      "art": {
-        "hero": "assets/games/grand-farms/hero.webp",
-        "icon": "assets/games/grand-farms/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar",
-          "url": "https://eastcoastbazaar.ca"
-        }
-      ],
-      "news": "https://github.com/chrispnbc-jpg/ecb-launcher/releases/latest/download/news-grand-farms.json",
-      "order": 10,
-      "visible": true
-    },
-    {
-      "id": "solitaire",
-      "title": "Solitaire",
-      "tagline": "Classic Klondike solitaire: draw one or three, with unlimited undo and a tutorial to get you started.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9N51RQQ2643F"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/solitaire/hero.webp",
-        "icon": "assets/games/solitaire/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 100,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json"
-    },
-    {
-      "id": "spider",
-      "title": "Spider Solitaire",
-      "tagline": "Build King-to-Ace runs with one, two or four suits.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9NQ30PDTTVP8"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/spider/hero.webp",
-        "icon": "assets/games/spider/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 110,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json"
-    },
-    {
-      "id": "freecell",
-      "title": "FreeCell",
-      "tagline": "Every card face up and four free cells: almost every deal can be won.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9N9X2ZVL1KTJ"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/freecell/hero.webp",
-        "icon": "assets/games/freecell/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 120,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json"
-    },
-    {
-      "id": "cribbage",
-      "title": "Cribbage",
-      "tagline": "Peg your way to 121 against the computer. The game does all the counting.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9NL2RQ6GH3XQ"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/cribbage/hero.webp",
-        "icon": "assets/games/cribbage/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 130,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json"
-    },
-    {
-      "id": "wordsearch",
-      "title": "Word Search",
-      "tagline": "Find the hidden words, with themes and three sizes to choose from.",
-      "engine": "godot",
-      "category": "puzzle",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9MSMXQBCX5HG"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/wordsearch/hero.webp",
-        "icon": "assets/games/wordsearch/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 140,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json"
-    },
-    {
-      "id": "backgammon",
-      "title": "Backgammon",
-      "tagline": "Race your checkers home and bear them off before the computer does.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9P74V46PWMFK"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/backgammon/hero.webp",
-        "icon": "assets/games/backgammon/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 150,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json"
-    },
-    {
-      "id": "checkers",
-      "title": "Checkers",
-      "tagline": "Jump, crown and capture against the computer, from easy to hard.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9P9TCRDC1HXW"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/checkers/hero.webp",
-        "icon": "assets/games/checkers/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 160,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json"
-    },
-    {
-      "id": "dailyword",
-      "title": "Daily Word",
-      "tagline": "Guess the five-letter word in six tries. A new word every day, plus practice words.",
-      "engine": "godot",
-      "category": "puzzle",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9PGFHWGVC7BF"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/dailyword/hero.webp",
-        "icon": "assets/games/dailyword/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 170,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json"
-    },
-    {
-      "id": "sudoku",
-      "title": "Sudoku",
-      "tagline": "A coastal puzzle journey across Canada, with a daily puzzle and hints that explain why.",
-      "engine": "godot",
-      "category": "puzzle",
-      "platform": "windows",
-      "free": true,
-      "msStore": {
-        "productId": "9P2J79425S7C"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/sudoku/hero.webp",
-        "icon": "assets/games/sudoku/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 180,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json"
-    },
-    {
-      "id": "solitaire-mobile",
-      "title": "Solitaire",
-      "tagline": "Classic Klondike solitaire: draw one or three, with unlimited undo and a tutorial to get you started.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/solitaire/hero.webp",
-        "icon": "assets/games/solitaire/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1100,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json"
-    },
-    {
-      "id": "spider-mobile",
-      "title": "Spider Solitaire",
-      "tagline": "Build King-to-Ace runs with one, two or four suits.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/spider/hero.webp",
-        "icon": "assets/games/spider/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1110,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json"
-    },
-    {
-      "id": "freecell-mobile",
-      "title": "FreeCell",
-      "tagline": "Every card face up and four free cells: almost every deal can be won.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/freecell/hero.webp",
-        "icon": "assets/games/freecell/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1120,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json"
-    },
-    {
-      "id": "cribbage-mobile",
-      "title": "Cribbage",
-      "tagline": "Peg your way to 121 against the computer. The game does all the counting.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/cribbage/hero.webp",
-        "icon": "assets/games/cribbage/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1130,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json"
-    },
-    {
-      "id": "wordsearch-mobile",
-      "title": "Word Search",
-      "tagline": "Find the hidden words, with themes and three sizes to choose from.",
-      "engine": "godot",
-      "category": "puzzle",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/wordsearch/hero.webp",
-        "icon": "assets/games/wordsearch/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1140,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json"
-    },
-    {
-      "id": "backgammon-mobile",
-      "title": "Backgammon",
-      "tagline": "Race your checkers home and bear them off before the computer does.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/backgammon/hero.webp",
-        "icon": "assets/games/backgammon/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1150,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json"
-    },
-    {
-      "id": "checkers-mobile",
-      "title": "Checkers",
-      "tagline": "Jump, crown and capture against the computer, from easy to hard.",
-      "engine": "godot",
-      "category": "cards",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/checkers/hero.webp",
-        "icon": "assets/games/checkers/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1160,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json"
-    },
-    {
-      "id": "dailyword-mobile",
-      "title": "Daily Word",
-      "tagline": "Guess the five-letter word in six tries. A new word every day, plus practice words.",
-      "engine": "godot",
-      "category": "puzzle",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/dailyword/hero.webp",
-        "icon": "assets/games/dailyword/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1170,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json"
-    },
-    {
-      "id": "sudoku-mobile",
-      "title": "Sudoku",
-      "tagline": "A coastal puzzle journey across Canada, with a daily puzzle and hints that explain why.",
-      "engine": "godot",
-      "category": "puzzle",
-      "platform": "android",
-      "free": true,
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "launchGate": false,
-      "art": {
-        "hero": "assets/games/sudoku/hero.webp",
-        "icon": "assets/games/sudoku/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "order": 1180,
-      "visible": true,
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json"
-    },
-    {
-      "id": "crazyeights",
-      "platform": "windows",
-      "order": 190,
-      "title": "Crazy Eights",
-      "tagline": "Classic Crazy Eights against friendly computer players. Match, play an 8!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/crazyeights.json",
-      "visible": true
-    },
-    {
-      "id": "crazyeights-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1190,
-      "title": "Crazy Eights",
-      "tagline": "Classic Crazy Eights against friendly computer players. Match, play an 8!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/crazyeights.json",
-      "visible": true
-    },
-    {
-      "id": "dominoes",
-      "platform": "windows",
-      "order": 200,
-      "title": "Dominoes",
-      "tagline": "Classic dominoes: Draw, Block, Mexican Train and All Fives in one game.",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dominoes.json",
-      "visible": true
-    },
-    {
-      "id": "dominoes-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1200,
-      "title": "Dominoes",
-      "tagline": "Classic dominoes: Draw, Block, Mexican Train and All Fives in one game.",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dominoes.json",
-      "visible": true
-    },
-    {
-      "id": "euchre",
-      "platform": "windows",
-      "order": 210,
-      "title": "Euchre",
-      "tagline": "Euchre with a computer partner. Call trump, take tricks, win the game!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/euchre.json",
-      "visible": true
-    },
-    {
-      "id": "euchre-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1210,
-      "title": "Euchre",
-      "tagline": "Euchre with a computer partner. Call trump, take tricks, win the game!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/euchre.json",
-      "visible": true
-    },
-    {
-      "id": "fortyfives",
-      "platform": "windows",
-      "order": 220,
-      "title": "Forty-fives",
-      "tagline": "Forty-fives, the Maritime card game, with a friendly computer partner.",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/fortyfives.json",
-      "visible": true
-    },
-    {
-      "id": "fortyfives-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1220,
-      "title": "Forty-fives",
-      "tagline": "Forty-fives, the Maritime card game, with a friendly computer partner.",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/fortyfives.json",
-      "visible": true
-    },
-    {
-      "id": "game2048",
-      "platform": "windows",
-      "order": 230,
-      "title": "2048",
-      "tagline": "Slide and join the tiles to reach 2048. Calm, clean and easy on the eyes.",
-      "engine": "godot",
-      "category": "puzzle",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
-      "visible": true
-    },
-    {
-      "id": "game2048-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1230,
-      "title": "2048",
-      "tagline": "Slide and join the tiles to reach 2048. Calm, clean and easy on the eyes.",
-      "engine": "godot",
-      "category": "puzzle",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
-      "visible": true
-    },
-    {
-      "id": "gemmatch",
-      "platform": "windows",
-      "order": 240,
-      "title": "Gem Match",
-      "tagline": "A shiny, relaxing match-three. Swap gems, make matches, clear the levels.",
-      "engine": "godot",
-      "category": "puzzle",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/gemmatch.json",
-      "visible": true
-    },
-    {
-      "id": "gemmatch-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1240,
-      "title": "Gem Match",
-      "tagline": "A shiny, relaxing match-three. Swap gems, make matches, clear the levels.",
-      "engine": "godot",
-      "category": "puzzle",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/gemmatch.json",
-      "visible": true
-    },
-    {
-      "id": "ginrummy",
-      "platform": "windows",
-      "order": 250,
-      "title": "Gin Rummy",
-      "tagline": "Gin Rummy against a friendly computer player. Make melds and knock!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/ginrummy.json",
-      "visible": true
-    },
-    {
-      "id": "ginrummy-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1250,
-      "title": "Gin Rummy",
-      "tagline": "Gin Rummy against a friendly computer player. Make melds and knock!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/ginrummy.json",
-      "visible": true
-    },
-    {
-      "id": "hearts",
-      "platform": "windows",
-      "order": 260,
-      "title": "Hearts",
-      "tagline": "Classic Hearts with three friendly computer players. Dodge the Queen!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/hearts.json",
-      "visible": true
-    },
-    {
-      "id": "hearts-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1260,
-      "title": "Hearts",
-      "tagline": "Classic Hearts with three friendly computer players. Dodge the Queen!",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/hearts.json",
-      "visible": true
-    },
-    {
-      "id": "jewelblocks",
-      "platform": "windows",
-      "order": 270,
-      "title": "Jewel Blocks",
-      "tagline": "Shiny falling-blocks puzzle with a round-the-world jewel hunt to play.",
-      "engine": "godot",
-      "category": "puzzle",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/jewelblocks.json",
-      "visible": true
-    },
-    {
-      "id": "jewelblocks-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1270,
-      "title": "Jewel Blocks",
-      "tagline": "Shiny falling-blocks puzzle with a round-the-world jewel hunt to play.",
-      "engine": "godot",
-      "category": "puzzle",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/jewelblocks.json",
-      "visible": true
-    },
-    {
-      "id": "puffinrun",
-      "platform": "windows",
-      "order": 280,
-      "title": "Puffin Run",
-      "tagline": "A gentle one-tap runner along an East Coast boardwalk. Jump, collect, smile.",
-      "engine": "godot",
-      "category": "action",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
-      "visible": true
-    },
-    {
-      "id": "puffinrun-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1280,
-      "title": "Puffin Run",
-      "tagline": "A gentle one-tap runner along an East Coast boardwalk. Jump, collect, smile.",
-      "engine": "godot",
-      "category": "action",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
-      "visible": true
-    },
-    {
-      "id": "yachtdice",
-      "platform": "windows",
-      "order": 290,
-      "title": "Yacht Dice",
-      "tagline": "The classic five-dice scoring game. Roll, hold and fill your scorecard.",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/yachtdice.json",
-      "visible": true
-    },
-    {
-      "id": "yachtdice-mobile",
-      "platform": "android",
-      "testers": {
-        "signup": "https://eastcoastbazaar.ca/pages/testers"
-      },
-      "order": 1290,
-      "title": "Yacht Dice",
-      "tagline": "The classic five-dice scoring game. Roll, hold and fill your scorecard.",
-      "engine": "godot",
-      "category": "cards",
-      "free": true,
-      "launchGate": false,
-      "art": {
-        "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/hero.webp",
-        "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/icon.webp"
-      },
-      "ratingLabel": null,
-      "links": [
-        {
-          "label": "East Coast Bazaar games",
-          "url": "https://eastcoastbazaar.ca/pages/games"
-        }
-      ],
-      "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/yachtdice.json",
-      "visible": true
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
     }
-  ]
+   ],
+   "order": 5,
+   "visible": true
+  },
+  {
+   "id": "grand-farms",
+   "title": "Grand Farms",
+   "tagline": "Plant, raise and grow your own farm in a cozy valley.",
+   "engine": "unity",
+   "category": "farming",
+   "platform": "windows",
+   "version": "0.1.0",
+   "download": null,
+   "exe": "GrandFarms.exe",
+   "launchGate": true,
+   "art": {
+    "hero": "assets/games/grand-farms/hero.webp",
+    "icon": "assets/games/grand-farms/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar",
+     "url": "https://eastcoastbazaar.ca"
+    }
+   ],
+   "news": "https://github.com/chrispnbc-jpg/ecb-launcher/releases/latest/download/news-grand-farms.json",
+   "order": 10,
+   "visible": true
+  },
+  {
+   "id": "solitaire",
+   "title": "Solitaire",
+   "tagline": "Classic Klondike solitaire: draw one or three, with unlimited undo and a tutorial to get you started.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9N51RQQ2643F"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/solitaire/hero.webp",
+    "icon": "assets/games/solitaire/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 100,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json"
+  },
+  {
+   "id": "spider",
+   "title": "Spider Solitaire",
+   "tagline": "Build King-to-Ace runs with one, two or four suits.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9NQ30PDTTVP8"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/spider/hero.webp",
+    "icon": "assets/games/spider/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 110,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json"
+  },
+  {
+   "id": "freecell",
+   "title": "FreeCell",
+   "tagline": "Every card face up and four free cells: almost every deal can be won.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9N9X2ZVL1KTJ"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/freecell/hero.webp",
+    "icon": "assets/games/freecell/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 120,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json"
+  },
+  {
+   "id": "cribbage",
+   "title": "Cribbage",
+   "tagline": "Peg your way to 121 against the computer. The game does all the counting.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9NL2RQ6GH3XQ"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/cribbage/hero.webp",
+    "icon": "assets/games/cribbage/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 130,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json"
+  },
+  {
+   "id": "wordsearch",
+   "title": "Word Search",
+   "tagline": "Find the hidden words, with themes and three sizes to choose from.",
+   "engine": "godot",
+   "category": "puzzle",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9MSMXQBCX5HG"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/wordsearch/hero.webp",
+    "icon": "assets/games/wordsearch/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 140,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json"
+  },
+  {
+   "id": "backgammon",
+   "title": "Backgammon",
+   "tagline": "Race your checkers home and bear them off before the computer does.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9P74V46PWMFK"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/backgammon/hero.webp",
+    "icon": "assets/games/backgammon/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 150,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json"
+  },
+  {
+   "id": "checkers",
+   "title": "Checkers",
+   "tagline": "Jump, crown and capture against the computer, from easy to hard.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9P9TCRDC1HXW"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/checkers/hero.webp",
+    "icon": "assets/games/checkers/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 160,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json"
+  },
+  {
+   "id": "dailyword",
+   "title": "Daily Word",
+   "tagline": "Guess the five-letter word in six tries. A new word every day, plus practice words.",
+   "engine": "godot",
+   "category": "puzzle",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9PGFHWGVC7BF"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/dailyword/hero.webp",
+    "icon": "assets/games/dailyword/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 170,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json"
+  },
+  {
+   "id": "sudoku",
+   "title": "Sudoku",
+   "tagline": "A coastal puzzle journey across Canada, with a daily puzzle and hints that explain why.",
+   "engine": "godot",
+   "category": "puzzle",
+   "platform": "windows",
+   "free": true,
+   "msStore": {
+    "productId": "9P2J79425S7C"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/sudoku/hero.webp",
+    "icon": "assets/games/sudoku/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 180,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json"
+  },
+  {
+   "id": "solitaire-mobile",
+   "title": "Solitaire",
+   "tagline": "Classic Klondike solitaire: draw one or three, with unlimited undo and a tutorial to get you started.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/solitaire/hero.webp",
+    "icon": "assets/games/solitaire/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1100,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json"
+  },
+  {
+   "id": "spider-mobile",
+   "title": "Spider Solitaire",
+   "tagline": "Build King-to-Ace runs with one, two or four suits.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/spider/hero.webp",
+    "icon": "assets/games/spider/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1110,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json"
+  },
+  {
+   "id": "freecell-mobile",
+   "title": "FreeCell",
+   "tagline": "Every card face up and four free cells: almost every deal can be won.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/freecell/hero.webp",
+    "icon": "assets/games/freecell/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1120,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json"
+  },
+  {
+   "id": "cribbage-mobile",
+   "title": "Cribbage",
+   "tagline": "Peg your way to 121 against the computer. The game does all the counting.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/cribbage/hero.webp",
+    "icon": "assets/games/cribbage/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1130,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json"
+  },
+  {
+   "id": "wordsearch-mobile",
+   "title": "Word Search",
+   "tagline": "Find the hidden words, with themes and three sizes to choose from.",
+   "engine": "godot",
+   "category": "puzzle",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/wordsearch/hero.webp",
+    "icon": "assets/games/wordsearch/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1140,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json"
+  },
+  {
+   "id": "backgammon-mobile",
+   "title": "Backgammon",
+   "tagline": "Race your checkers home and bear them off before the computer does.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/backgammon/hero.webp",
+    "icon": "assets/games/backgammon/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1150,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json"
+  },
+  {
+   "id": "checkers-mobile",
+   "title": "Checkers",
+   "tagline": "Jump, crown and capture against the computer, from easy to hard.",
+   "engine": "godot",
+   "category": "cards",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/checkers/hero.webp",
+    "icon": "assets/games/checkers/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1160,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json"
+  },
+  {
+   "id": "dailyword-mobile",
+   "title": "Daily Word",
+   "tagline": "Guess the five-letter word in six tries. A new word every day, plus practice words.",
+   "engine": "godot",
+   "category": "puzzle",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/dailyword/hero.webp",
+    "icon": "assets/games/dailyword/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1170,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json"
+  },
+  {
+   "id": "sudoku-mobile",
+   "title": "Sudoku",
+   "tagline": "A coastal puzzle journey across Canada, with a daily puzzle and hints that explain why.",
+   "engine": "godot",
+   "category": "puzzle",
+   "platform": "android",
+   "free": true,
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/sudoku/hero.webp",
+    "icon": "assets/games/sudoku/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 1180,
+   "visible": true,
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json"
+  },
+  {
+   "id": "crazyeights",
+   "platform": "windows",
+   "order": 190,
+   "title": "Crazy Eights",
+   "tagline": "Classic Crazy Eights against friendly computer players. Match, play an 8!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/crazyeights.json",
+   "visible": true
+  },
+  {
+   "id": "crazyeights-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1190,
+   "title": "Crazy Eights",
+   "tagline": "Classic Crazy Eights against friendly computer players. Match, play an 8!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/crazyeights.json",
+   "visible": true
+  },
+  {
+   "id": "dominoes",
+   "platform": "windows",
+   "order": 200,
+   "title": "Dominoes",
+   "tagline": "Classic dominoes: Draw, Block, Mexican Train and All Fives in one game.",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dominoes.json",
+   "visible": true
+  },
+  {
+   "id": "dominoes-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1200,
+   "title": "Dominoes",
+   "tagline": "Classic dominoes: Draw, Block, Mexican Train and All Fives in one game.",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dominoes.json",
+   "visible": true
+  },
+  {
+   "id": "euchre",
+   "platform": "windows",
+   "order": 210,
+   "title": "Euchre",
+   "tagline": "Euchre with a computer partner. Call trump, take tricks, win the game!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/euchre.json",
+   "visible": true
+  },
+  {
+   "id": "euchre-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1210,
+   "title": "Euchre",
+   "tagline": "Euchre with a computer partner. Call trump, take tricks, win the game!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/euchre.json",
+   "visible": true
+  },
+  {
+   "id": "fortyfives",
+   "platform": "windows",
+   "order": 220,
+   "title": "Forty-fives",
+   "tagline": "Forty-fives, the Maritime card game, with a friendly computer partner.",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/fortyfives.json",
+   "visible": true
+  },
+  {
+   "id": "fortyfives-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1220,
+   "title": "Forty-fives",
+   "tagline": "Forty-fives, the Maritime card game, with a friendly computer partner.",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/fortyfives.json",
+   "visible": true
+  },
+  {
+   "id": "game2048",
+   "platform": "windows",
+   "order": 230,
+   "title": "2048",
+   "tagline": "Slide and join the tiles to reach 2048. Calm, clean and easy on the eyes.",
+   "engine": "godot",
+   "category": "puzzle",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
+   "visible": true
+  },
+  {
+   "id": "game2048-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1230,
+   "title": "2048",
+   "tagline": "Slide and join the tiles to reach 2048. Calm, clean and easy on the eyes.",
+   "engine": "godot",
+   "category": "puzzle",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
+   "visible": true
+  },
+  {
+   "id": "gemmatch",
+   "platform": "windows",
+   "order": 240,
+   "title": "Gem Match",
+   "tagline": "A shiny, relaxing match-three. Swap gems, make matches, clear the levels.",
+   "engine": "godot",
+   "category": "puzzle",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/gemmatch.json",
+   "visible": true
+  },
+  {
+   "id": "gemmatch-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1240,
+   "title": "Gem Match",
+   "tagline": "A shiny, relaxing match-three. Swap gems, make matches, clear the levels.",
+   "engine": "godot",
+   "category": "puzzle",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/gemmatch.json",
+   "visible": true
+  },
+  {
+   "id": "ginrummy",
+   "platform": "windows",
+   "order": 250,
+   "title": "Gin Rummy",
+   "tagline": "Gin Rummy against a friendly computer player. Make melds and knock!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/ginrummy.json",
+   "visible": true
+  },
+  {
+   "id": "ginrummy-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1250,
+   "title": "Gin Rummy",
+   "tagline": "Gin Rummy against a friendly computer player. Make melds and knock!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/ginrummy.json",
+   "visible": true
+  },
+  {
+   "id": "hearts",
+   "platform": "windows",
+   "order": 260,
+   "title": "Hearts",
+   "tagline": "Classic Hearts with three friendly computer players. Dodge the Queen!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/hearts.json",
+   "visible": true
+  },
+  {
+   "id": "hearts-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1260,
+   "title": "Hearts",
+   "tagline": "Classic Hearts with three friendly computer players. Dodge the Queen!",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/hearts.json",
+   "visible": true
+  },
+  {
+   "id": "jewelblocks",
+   "platform": "windows",
+   "order": 270,
+   "title": "Jewel Blocks",
+   "tagline": "Shiny falling-blocks puzzle with a round-the-world jewel hunt to play.",
+   "engine": "godot",
+   "category": "puzzle",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/jewelblocks.json",
+   "visible": true
+  },
+  {
+   "id": "jewelblocks-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1270,
+   "title": "Jewel Blocks",
+   "tagline": "Shiny falling-blocks puzzle with a round-the-world jewel hunt to play.",
+   "engine": "godot",
+   "category": "puzzle",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/jewelblocks.json",
+   "visible": true
+  },
+  {
+   "id": "puffinrun",
+   "platform": "windows",
+   "order": 280,
+   "title": "Puffin Run",
+   "tagline": "A gentle one-tap runner along an East Coast boardwalk. Jump, collect, smile.",
+   "engine": "godot",
+   "category": "action",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
+   "visible": true
+  },
+  {
+   "id": "puffinrun-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1280,
+   "title": "Puffin Run",
+   "tagline": "A gentle one-tap runner along an East Coast boardwalk. Jump, collect, smile.",
+   "engine": "godot",
+   "category": "action",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
+   "visible": true
+  },
+  {
+   "id": "yachtdice",
+   "platform": "windows",
+   "order": 290,
+   "title": "Yacht Dice",
+   "tagline": "The classic five-dice scoring game. Roll, hold and fill your scorecard.",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/yachtdice.json",
+   "visible": true
+  },
+  {
+   "id": "yachtdice-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers"
+   },
+   "order": 1290,
+   "title": "Yacht Dice",
+   "tagline": "The classic five-dice scoring game. Roll, hold and fill your scorecard.",
+   "engine": "godot",
+   "category": "cards",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/yachtdice.json",
+   "visible": true
+  }
+ ]
 }
