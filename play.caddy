@@ -1,0 +1,24 @@
+# ECB "Play now" pages. Goes inside the eastcoastbazaar.ca { ... } block, next to the other handle blocks.
+# It only answers /play and /play/...; everything else on the site stays as it is.
+
+redir /play /play/ 308
+
+handle /play/* {
+	root * /srv/ecb-site/current
+	try_files {path} {path}/index.html
+
+	# fingerprinted files never change: browsers may keep them for a year
+	@assets path /play/assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+
+	# the pages themselves are re-checked every time, so an update shows right away
+	@pages not path /play/assets/*
+	header @pages Cache-Control "no-cache"
+
+	header X-Content-Type-Options "nosniff"
+
+	# sends the .br / .gz copy that lies next to a file when there is one
+	file_server {
+		precompressed br gzip
+	}
+}
