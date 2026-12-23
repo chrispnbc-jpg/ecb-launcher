@@ -14,15 +14,15 @@
    "id": "launcher",
    "kind": "house",
    "weight": 1,
-   "title": "ECB Game Launcher",
-   "short": "All our games on PC in one place. Free.",
-   "text": "All East Coast Bazaar games on PC in one place. Free on the Microsoft Store.",
-   "url": "https://apps.microsoft.com/detail/9NX5DWTX7KCV",
+   "title": "ECB Launcher",
+   "short": "Nine free PC games in one place, with news and updates.",
+   "text": "Play nine free East Coast Bazaar card and puzzle games on PC, all in one place. Free on the Microsoft Store.",
+   "url": "https://apps.microsoft.com/detail/9MZK1HBF0BJ7",
    "button": "Get it free",
    "qr": [
     {
      "label": "Get it for PC",
-     "img": "qr_launcher_pc.png"
+     "img": "qr_launcher_pc_v2.png"
     }
    ]
   },
@@ -30,14 +30,14 @@
    "id": "testers",
    "kind": "house",
    "weight": 3,
-   "title": "Early access: play our new games first",
-   "short": "Help bring our games to phones. Testers get the full version free.",
-   "text": "Help us bring this game to Android phones. Join our free tester group, play the phone version before anyone else, and get the full version free when it launches: no ads, every theme unlocked, and your name in the credits if you'd like.",
+   "title": "Our phone games are in beta",
+   "short": "Request an invitation to play them on Android before launch.",
+   "text": "Our card and puzzle games are in beta on Android phones. Request an invitation to play the phone versions before they launch.",
    "url": "https://eastcoastbazaar.ca/pages/testers",
-   "button": "Sign up",
+   "button": "Request invite",
    "qr": [
     {
-     "label": "Sign up on your phone",
+     "label": "Request it on your phone",
      "img": "qr_testers.png"
     }
    ]
@@ -47,8 +47,8 @@
    "kind": "affiliate",
    "weight": 2,
    "title": "Meshy",
-   "short": "Turn a photo or an idea into a 3D model with AI.",
-   "text": "Turn a photo or an idea into a 3D model with AI. Great for game props, figures and 3D printing.",
+   "short": "60% off your first month, code NEWENJOY60. New customers.",
+   "text": "Turn a photo or an idea into a 3D model with AI. New customers get 60% off the first month of a monthly Pro, Premium or Ultra plan with code NEWENJOY60.",
    "url": "https://eastcoastbazaar.ca/go/meshy",
    "button": "Try Meshy",
    "qr": [
