@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-19",
+ "updated": "2026-12-30",
  "games": [
   {
    "id": "monster-truck",
@@ -26,7 +26,8 @@
     }
    ],
    "order": 5,
-   "visible": true
+   "visible": true,
+   "kind": "action"
   },
   {
    "id": "grand-farms",
@@ -52,7 +53,8 @@
    ],
    "news": "https://github.com/chrispnbc-jpg/ecb-launcher/releases/latest/download/news-grand-farms.json",
    "order": 10,
-   "visible": true
+   "visible": false,
+   "kind": "action"
   },
   {
    "id": "solitaire",
@@ -68,7 +70,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/solitaire/hero.webp",
-    "icon": "assets/games/solitaire/icon.webp"
+    "icon": "assets/games/solitaire/icon.webp",
+    "title": "assets/games/solitaire/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -79,7 +82,9 @@
    ],
    "order": 100,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json",
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/solitaire/"
   },
   {
    "id": "spider",
@@ -95,7 +100,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/spider/hero.webp",
-    "icon": "assets/games/spider/icon.webp"
+    "icon": "assets/games/spider/icon.webp",
+    "title": "assets/games/spider/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -106,7 +112,9 @@
    ],
    "order": 110,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json",
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/spider/"
   },
   {
    "id": "freecell",
@@ -122,7 +130,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/freecell/hero.webp",
-    "icon": "assets/games/freecell/icon.webp"
+    "icon": "assets/games/freecell/icon.webp",
+    "title": "assets/games/freecell/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -133,7 +142,9 @@
    ],
    "order": 120,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json",
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/freecell/"
   },
   {
    "id": "cribbage",
@@ -149,7 +160,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/cribbage/hero.webp",
-    "icon": "assets/games/cribbage/icon.webp"
+    "icon": "assets/games/cribbage/icon.webp",
+    "title": "assets/games/cribbage/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -160,7 +172,9 @@
    ],
    "order": 130,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json",
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/cribbage/"
   },
   {
    "id": "wordsearch",
@@ -176,7 +190,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/wordsearch/hero.webp",
-    "icon": "assets/games/wordsearch/icon.webp"
+    "icon": "assets/games/wordsearch/icon.webp",
+    "title": "assets/games/wordsearch/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -187,7 +202,9 @@
    ],
    "order": 140,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json",
+   "kind": "words",
+   "play": "https://eastcoastbazaar.ca/play/wordsearch/"
   },
   {
    "id": "backgammon",
@@ -203,7 +220,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/backgammon/hero.webp",
-    "icon": "assets/games/backgammon/icon.webp"
+    "icon": "assets/games/backgammon/icon.webp",
+    "title": "assets/games/backgammon/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -214,7 +232,9 @@
    ],
    "order": 150,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json",
+   "kind": "board",
+   "play": "https://eastcoastbazaar.ca/play/backgammon/"
   },
   {
    "id": "checkers",
@@ -230,7 +250,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/checkers/hero.webp",
-    "icon": "assets/games/checkers/icon.webp"
+    "icon": "assets/games/checkers/icon.webp",
+    "title": "assets/games/checkers/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -241,11 +262,13 @@
    ],
    "order": 160,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json",
+   "kind": "board",
+   "play": "https://eastcoastbazaar.ca/play/checkers/"
   },
   {
    "id": "dailyword",
-   "title": "Daily Word",
+   "title": "Kettle Word",
    "tagline": "Guess the five-letter word in six tries. A new word every day, plus practice words.",
    "engine": "godot",
    "category": "puzzle",
@@ -256,8 +279,9 @@
    },
    "launchGate": false,
    "art": {
-    "hero": "assets/games/dailyword/hero.webp",
-    "icon": "assets/games/dailyword/icon.webp"
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dailyword/hero-kettle-word.webp",
+    "icon": "assets/games/dailyword/icon.webp",
+    "title": "assets/games/dailyword/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -268,7 +292,9 @@
    ],
    "order": 170,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json",
+   "kind": "words",
+   "play": "https://eastcoastbazaar.ca/play/dailyword/"
   },
   {
    "id": "sudoku",
@@ -284,7 +310,8 @@
    "launchGate": false,
    "art": {
     "hero": "assets/games/sudoku/hero.webp",
-    "icon": "assets/games/sudoku/icon.webp"
+    "icon": "assets/games/sudoku/icon.webp",
+    "title": "assets/games/sudoku/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -295,7 +322,9 @@
    ],
    "order": 180,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json",
+   "kind": "puzzle",
+   "play": "https://eastcoastbazaar.ca/play/sudoku/"
   },
   {
    "id": "solitaire-mobile",
@@ -306,7 +335,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=solitaire"
    },
    "launchGate": false,
    "art": {
@@ -322,7 +351,8 @@
    ],
    "order": 1100,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/solitaire.json",
+   "kind": "cards"
   },
   {
    "id": "spider-mobile",
@@ -333,7 +363,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=spider"
    },
    "launchGate": false,
    "art": {
@@ -349,7 +379,8 @@
    ],
    "order": 1110,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/spider.json",
+   "kind": "cards"
   },
   {
    "id": "freecell-mobile",
@@ -360,7 +391,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=freecell"
    },
    "launchGate": false,
    "art": {
@@ -376,7 +407,8 @@
    ],
    "order": 1120,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/freecell.json",
+   "kind": "cards"
   },
   {
    "id": "cribbage-mobile",
@@ -387,7 +419,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=cribbage"
    },
    "launchGate": false,
    "art": {
@@ -403,7 +435,8 @@
    ],
    "order": 1130,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/cribbage.json",
+   "kind": "cards"
   },
   {
    "id": "wordsearch-mobile",
@@ -414,7 +447,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=wordsearch"
    },
    "launchGate": false,
    "art": {
@@ -430,7 +463,8 @@
    ],
    "order": 1140,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/wordsearch.json",
+   "kind": "words"
   },
   {
    "id": "backgammon-mobile",
@@ -441,7 +475,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=backgammon"
    },
    "launchGate": false,
    "art": {
@@ -457,7 +491,8 @@
    ],
    "order": 1150,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/backgammon.json",
+   "kind": "board"
   },
   {
    "id": "checkers-mobile",
@@ -468,7 +503,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=checkers"
    },
    "launchGate": false,
    "art": {
@@ -484,22 +519,23 @@
    ],
    "order": 1160,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/checkers.json",
+   "kind": "board"
   },
   {
    "id": "dailyword-mobile",
-   "title": "Daily Word",
+   "title": "Kettle Word",
    "tagline": "Guess the five-letter word in six tries. A new word every day, plus practice words.",
    "engine": "godot",
    "category": "puzzle",
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=dailyword"
    },
    "launchGate": false,
    "art": {
-    "hero": "assets/games/dailyword/hero.webp",
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dailyword/hero-kettle-word.webp",
     "icon": "assets/games/dailyword/icon.webp"
    },
    "ratingLabel": null,
@@ -511,7 +547,8 @@
    ],
    "order": 1170,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dailyword.json",
+   "kind": "words"
   },
   {
    "id": "sudoku-mobile",
@@ -522,7 +559,7 @@
    "platform": "android",
    "free": true,
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=sudoku"
    },
    "launchGate": false,
    "art": {
@@ -538,7 +575,8 @@
    ],
    "order": 1180,
    "visible": true,
-   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json"
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/sudoku.json",
+   "kind": "puzzle"
   },
   {
    "id": "crazyeights",
@@ -552,7 +590,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/crazyeights/icon.webp",
+    "title": "assets/games/crazyeights/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -562,13 +601,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/crazyeights.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/crazyeights/"
   },
   {
    "id": "crazyeights-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=crazyeights"
    },
    "order": 1190,
    "title": "Crazy Eights",
@@ -589,7 +630,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/crazyeights.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards"
   },
   {
    "id": "dominoes",
@@ -603,7 +645,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/dominoes/icon.webp",
+    "title": "assets/games/dominoes/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -613,13 +656,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dominoes.json",
-   "visible": true
+   "visible": true,
+   "kind": "board",
+   "play": "https://eastcoastbazaar.ca/play/dominoes/"
   },
   {
    "id": "dominoes-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=dominoes"
    },
    "order": 1200,
    "title": "Dominoes",
@@ -640,7 +685,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/dominoes.json",
-   "visible": true
+   "visible": true,
+   "kind": "board"
   },
   {
    "id": "euchre",
@@ -654,7 +700,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/euchre/icon.webp",
+    "title": "assets/games/euchre/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -664,13 +711,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/euchre.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/euchre/"
   },
   {
    "id": "euchre-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=euchre"
    },
    "order": 1210,
    "title": "Euchre",
@@ -691,7 +740,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/euchre.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards"
   },
   {
    "id": "fortyfives",
@@ -705,7 +755,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/fortyfives/icon.webp",
+    "title": "assets/games/fortyfives/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -715,13 +766,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/fortyfives.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/fortyfives/"
   },
   {
    "id": "fortyfives-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=fortyfives"
    },
    "order": 1220,
    "title": "Forty-fives",
@@ -742,21 +795,23 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/fortyfives.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards"
   },
   {
    "id": "game2048",
    "platform": "windows",
    "order": 230,
-   "title": "2048",
+   "title": "Double Batch",
    "tagline": "Slide and join the tiles to reach 2048. Calm, clean and easy on the eyes.",
    "engine": "godot",
    "category": "puzzle",
    "free": true,
    "launchGate": false,
    "art": {
-    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon.webp"
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero-double-batch.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon-x2.webp",
+    "title": "assets/games/game2048/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -766,24 +821,26 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
-   "visible": true
+   "visible": true,
+   "kind": "puzzle",
+   "play": "https://eastcoastbazaar.ca/play/2048/"
   },
   {
    "id": "game2048-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=2048"
    },
    "order": 1230,
-   "title": "2048",
+   "title": "Double Batch",
    "tagline": "Slide and join the tiles to reach 2048. Calm, clean and easy on the eyes.",
    "engine": "godot",
    "category": "puzzle",
    "free": true,
    "launchGate": false,
    "art": {
-    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon.webp"
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/hero-double-batch.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/game2048/icon-x2.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -793,7 +850,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
-   "visible": true
+   "visible": true,
+   "kind": "puzzle"
   },
   {
    "id": "gemmatch",
@@ -807,7 +865,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/gemmatch/icon.webp",
+    "title": "assets/games/gemmatch/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -817,13 +876,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/gemmatch.json",
-   "visible": true
+   "visible": true,
+   "kind": "puzzle",
+   "play": "https://eastcoastbazaar.ca/play/gemmatch/"
   },
   {
    "id": "gemmatch-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=gemmatch"
    },
    "order": 1240,
    "title": "Gem Match",
@@ -844,7 +905,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/gemmatch.json",
-   "visible": true
+   "visible": true,
+   "kind": "puzzle"
   },
   {
    "id": "ginrummy",
@@ -858,7 +920,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/ginrummy/icon.webp",
+    "title": "assets/games/ginrummy/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -868,13 +931,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/ginrummy.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/ginrummy/"
   },
   {
    "id": "ginrummy-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=ginrummy"
    },
    "order": 1250,
    "title": "Gin Rummy",
@@ -895,7 +960,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/ginrummy.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards"
   },
   {
    "id": "hearts",
@@ -909,7 +975,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/hearts/icon.webp",
+    "title": "assets/games/hearts/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -919,13 +986,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/hearts.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards",
+   "play": "https://eastcoastbazaar.ca/play/hearts/"
   },
   {
    "id": "hearts-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=hearts"
    },
    "order": 1260,
    "title": "Hearts",
@@ -946,7 +1015,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/hearts.json",
-   "visible": true
+   "visible": true,
+   "kind": "cards"
   },
   {
    "id": "jewelblocks",
@@ -960,7 +1030,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/jewelblocks/icon.webp",
+    "title": "assets/games/jewelblocks/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -970,13 +1041,14 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/jewelblocks.json",
-   "visible": true
+   "visible": true,
+   "kind": "puzzle"
   },
   {
    "id": "jewelblocks-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=jewelblocks"
    },
    "order": 1270,
    "title": "Jewel Blocks",
@@ -997,7 +1069,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/jewelblocks.json",
-   "visible": true
+   "visible": true,
+   "kind": "puzzle"
   },
   {
    "id": "puffinrun",
@@ -1011,7 +1084,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/puffinrun/icon.webp",
+    "title": "assets/games/puffinrun/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -1021,13 +1095,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
-   "visible": true
+   "visible": true,
+   "kind": "action",
+   "play": "https://eastcoastbazaar.ca/play/puffinrun/"
   },
   {
    "id": "puffinrun-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=puffinrun"
    },
    "order": 1280,
    "title": "Puffin Run",
@@ -1048,7 +1124,8 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
-   "visible": true
+   "visible": true,
+   "kind": "action"
   },
   {
    "id": "yachtdice",
@@ -1062,7 +1139,8 @@
    "launchGate": false,
    "art": {
     "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/hero.webp",
-    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/icon.webp"
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/yachtdice/icon.webp",
+    "title": "assets/games/yachtdice/title.webp"
    },
    "ratingLabel": null,
    "links": [
@@ -1072,13 +1150,15 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/yachtdice.json",
-   "visible": true
+   "visible": true,
+   "kind": "board",
+   "play": "https://eastcoastbazaar.ca/play/yachtdice/"
   },
   {
    "id": "yachtdice-mobile",
    "platform": "android",
    "testers": {
-    "signup": "https://eastcoastbazaar.ca/pages/testers"
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=yachtdice"
    },
    "order": 1290,
    "title": "Yacht Dice",
@@ -1099,6 +1179,59 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/yachtdice.json",
+   "visible": true,
+   "kind": "board"
+  }
+ ],
+ "webGames": [
+  {
+   "id": "pinball",
+   "title": "Pinball",
+   "tagline": "Twenty arcade machines with ramps, multiball, bells and whistles.",
+   "engine": "godot",
+   "category": "action",
+   "kind": "action",
+   "platform": "web",
+   "free": true,
+   "play": "https://eastcoastbazaar.ca/play/pinball/",
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/pinball/title.webp",
+    "icon": "assets/games/pinball/icon.webp",
+    "title": "assets/games/pinball/title.webp"
+   },
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 300,
+   "visible": true
+  },
+  {
+   "id": "miniputt",
+   "title": "Mini Putt",
+   "tagline": "Eighteen holes by the harbour, down a neon alley and through the maple woods.",
+   "engine": "godot",
+   "category": "action",
+   "kind": "action",
+   "platform": "web",
+   "free": true,
+   "play": "https://eastcoastbazaar.ca/play/miniputt/",
+   "launchGate": false,
+   "art": {
+    "hero": "assets/games/miniputt/title.webp",
+    "icon": "assets/games/miniputt/icon.webp",
+    "title": "assets/games/miniputt/title.webp"
+   },
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "order": 310,
    "visible": true
   }
  ]

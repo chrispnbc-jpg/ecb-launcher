@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-30",
+  "version": "1.2.0",
+  "tag": "New name",
+  "title": "Daily Word is now Kettle Word",
+  "added": [
+   "New name: Kettle Word",
+   "Still one new five-letter word every day, plus practice words"
+  ],
+  "fixed": [],
+  "body": "What’s new\n• New name: Kettle Word\n• Still one new five-letter word every day, plus practice words"
+ },
+ {
   "date": "2026-11-29",
   "version": "1.0.4",
   "tag": "Patch 1.0.4",

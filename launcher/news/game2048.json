@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-30",
+  "version": "1.2.0",
+  "tag": "New name",
+  "title": "2048 is now Double Batch",
+  "added": [
+   "New name and a new icon",
+   "Play it free in your browser on eastcoastbazaar.ca",
+   "Same game: slide and join the tiles to reach 2048"
+  ],
+  "fixed": [],
+  "body": "What’s new\n• New name and a new icon\n• Play it free in your browser on eastcoastbazaar.ca\n• Same game: slide and join the tiles to reach 2048"
+ },
+ {
   "date": "2026-11-29",
   "version": "1.0.0",
   "tag": "Version 1.0.0",
