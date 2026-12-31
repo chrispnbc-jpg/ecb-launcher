@@ -1,5 +1,0 @@
-847a2df2e629fbef67563969eba6811c46fa8a1a601da3bd6d8f7f0e9b945e83  play/assets/pool-1514b816f7/main.pck
-b537773e36e16dc561d5dc62009d0da70a0660c2ef0ecd694a250d24ebaf8ca0  play/assets/pool-1514b816f7/x/people_earl.pck
-4ff57e6a46092244023a9a5abf348bf1839dc8e1c034b9f4e1783ac6503eb9e3  play/assets/pool-1514b816f7/x/people_marge.pck
-614c41dbfc17e907b0bd58444a45b16e9a398c7fb40ffec1d3bb72010beff0a4  play/index.html
-8193918ef46aa163ca8562cc4ccab8de25b1e318f0c09ad2a03101434b2c8e22  play/pool/index.html
