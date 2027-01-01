@@ -823,6 +823,9 @@
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/game2048.json",
    "visible": true,
    "kind": "puzzle",
+   "msStore": {
+    "productId": "9NLVG0G8FN5F"
+   },
    "play": "https://eastcoastbazaar.ca/play/2048/"
   },
   {
