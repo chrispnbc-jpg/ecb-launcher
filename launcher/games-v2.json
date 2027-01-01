@@ -1282,9 +1282,9 @@
    "play": "https://eastcoastbazaar.ca/play/miniputt/",
    "launchGate": false,
    "art": {
-    "hero": "assets/games/miniputt/title.webp",
-    "icon": "assets/games/miniputt/icon.webp",
-    "title": "assets/games/miniputt/title.webp"
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/miniputt/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/miniputt/icon.webp",
+    "title": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/miniputt/title.webp"
    },
    "links": [
     {
