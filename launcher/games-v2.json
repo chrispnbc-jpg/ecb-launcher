@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "games": [
   {
    "id": "monster-truck",
@@ -1124,6 +1124,64 @@
     }
    ],
    "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/puffinrun.json",
+   "visible": true,
+   "kind": "action"
+  },
+  {
+   "id": "pool",
+   "platform": "windows",
+   "order": 285,
+   "title": "Pool",
+   "tagline": "Eight-ball in a warm pool hall by the harbour. Play Dot, Marge or Earl, who wait at the table for your shot.",
+   "engine": "godot",
+   "category": "action",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/pool/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/pool/icon.webp",
+    "title": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/pool/title.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/pool.json",
+   "visible": true,
+   "kind": "action",
+   "play": "https://eastcoastbazaar.ca/play/pool/",
+   "msStore": {
+    "productId": "9N5N5RRPPGCV"
+   }
+  },
+  {
+   "id": "pool-mobile",
+   "platform": "android",
+   "testers": {
+    "signup": "https://eastcoastbazaar.ca/pages/testers?game=pool"
+   },
+   "order": 1285,
+   "title": "Pool",
+   "tagline": "Eight-ball in a warm pool hall by the harbour. Play Dot, Marge or Earl, who wait at the table for your shot.",
+   "engine": "godot",
+   "category": "action",
+   "free": true,
+   "launchGate": false,
+   "art": {
+    "hero": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/pool/hero.webp",
+    "icon": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/art/pool/icon.webp"
+   },
+   "ratingLabel": null,
+   "links": [
+    {
+     "label": "East Coast Bazaar games",
+     "url": "https://eastcoastbazaar.ca/pages/games"
+    }
+   ],
+   "news": "https://raw.githubusercontent.com/chrispnbc-jpg/ecb-launcher/main/launcher/news/pool.json",
    "visible": true,
    "kind": "action"
   },
